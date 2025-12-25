@@ -13,7 +13,6 @@ import org.springframework.web.bind.annotation.RestController;
 import lombok.RequiredArgsConstructor;
 
 @RestController
-@RequestMapping("/api/images")
 @RequiredArgsConstructor
 public class ImageController {
 
